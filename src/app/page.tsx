@@ -92,7 +92,7 @@ export default function Home() {
               <div className="absolute -inset-4 bg-[#e8dfd2] rounded-full blur-2xl opacity-70"></div>
 
               <Image
-                src="/profile-professional.png"
+                src="/zahra.jpeg"
                 alt="Zahra Khalid"
                 width={400}
                 height={500}
